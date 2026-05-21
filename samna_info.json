@@ -1,7 +1,7 @@
 {
     "serial_number": "00000026",
-    "sender_port": "tcp://0.0.0.0:40511",
-    "receiver_port": "tcp://0.0.0.0:41765",
+    "sender_port": "tcp://0.0.0.0:57833",
+    "receiver_port": "tcp://0.0.0.0:40815",
     "samna_node_id": 1,
     "device_name": "Dynapse1DevKit",
     "python_node_id": 2
